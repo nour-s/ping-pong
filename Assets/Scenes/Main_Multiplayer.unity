@@ -134,6 +134,7 @@ GameObject:
   - component: {fileID: 138559774}
   - component: {fileID: 138559773}
   - component: {fileID: 138559775}
+  - component: {fileID: 138559776}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -150,7 +151,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 138559772}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 66ad2b4d10697084396fe630fd386e92, type: 3}
+  m_Script: {fileID: 11500000, guid: ed6cb2bf08967264fa8c560b9f248bfe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 15
@@ -195,10 +196,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GlobalObjectIdHash: 939193995
+  GlobalObjectIdHash: 173229182
   AlwaysReplicateAsRoot: 0
   DontDestroyWithOwner: 0
   AutoObjectParentSync: 1
+--- !u!114 &138559776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 138559772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed6cb2bf08967264fa8c560b9f248bfe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 15
+  _scoreText: {fileID: 0}
+  _ballPrefab: {fileID: 0}
+  audioSource: {fileID: 0}
+  hitSounds: []
+  loseSounds: []
+  lineRenderer: {fileID: 0}
+  positions: []
+  isPlayer1Connected: 0
 --- !u!1 &188072114
 GameObject:
   m_ObjectHideFlags: 0
@@ -2415,7 +2437,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GlobalObjectIdHash: 3607300826
+  GlobalObjectIdHash: 288402700
   AlwaysReplicateAsRoot: 0
   DontDestroyWithOwner: 0
   AutoObjectParentSync: 1
