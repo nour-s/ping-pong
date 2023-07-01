@@ -36,7 +36,7 @@ public class GameManagerMultiplayer : NetworkBehaviour
 
         NetworkManager.OnServerStarted += OnServerStarted;
         NetworkManager.OnClientConnectedCallback += OnClientConnected;
-        NetworkManager.ConnectionApprovalCallback += ApproveConnection;
+        // NetworkManager.ConnectionApprovalCallback += ApproveConnection;
     }
 
     private void OnClientConnected(ulong obj)
@@ -49,14 +49,14 @@ public class GameManagerMultiplayer : NetworkBehaviour
         serverStarted = true;
     }
 
-    private void ApproveConnection(byte[] payload, ulong clientId, NetworkManager.ConnectionApprovedDelegate callback)
-    {
-        Debug.Log("Client connected: " + clientId);
-        var position = isPlayer1Connected ? positions[1] : positions[0];
-        isPlayer1Connected = true;
+    // private void ApproveConnection(byte[] payload, ulong clientId, NetworkManager.ConnectionApprovedDelegate callback)
+    // {
+    //     Debug.Log("Client connected: " + clientId);
+    //     var position = isPlayer1Connected ? positions[1] : positions[0];
+    //     isPlayer1Connected = true;
 
-        callback(true, null, true, position, Quaternion.identity);
-    }
+    //     callback(true, null, true, position, Quaternion.identity);
+    // }
 
     Vector2 ballPrevPos;
 
